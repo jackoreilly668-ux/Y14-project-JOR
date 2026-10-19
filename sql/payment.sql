@@ -10,7 +10,6 @@ cursor.execute("""
         amount_id INTEGER, -- Payment amount (optional)
         payment_date TEXT NOT NULL, -- Date of payment
         payment_method TEXT NOT NULL -- Method of payment (e.g., credit card, cash, etc.)
-    
         FOREIGN KEY (trip_id) 
             REFERENCES tblBookings(trip_id) -- Foreign key constraint referencing the pasengers table
 

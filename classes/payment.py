@@ -1,3 +1,4 @@
+
 class Payment:
     payment_id: int
     amount: float
@@ -7,3 +8,4 @@ class Payment:
         self.payment_id = payment_id
         self.amount = amount
         self.payment_method = payment_method
+        

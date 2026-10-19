@@ -12,7 +12,9 @@ cursor.execute("""
         number INTEGER UNIQUE NOT NULL, -- Unique booking number 
         pickup_location TEXT NOT NULL, -- Pickup location (required)
         dropoff_address TEXT NOT NULL -- Address of the dropoff location (required)
-    
+        rating INTEGER NOT NULL, -- Rating given by the passenger (required)
+        comments TEXT, -- Comments provided by the passenger (optional)
+        date TEXT NOT NULL, -- Date of the review (required)
         FOREIGN KEY (trip_id) 
             REFERENCES tblBookings(trip_id) -- Foreign key constraint referencing the trips table
 

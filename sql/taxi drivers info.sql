@@ -9,7 +9,10 @@ cursor.execute("""
         name TEXT NOT NULL, -- Driver name (required) 
         dob TEXT NOT NULL, -- Driver date of birth (required)
         license_number TEXT UNIQUE NOT NULL, -- Unique license number
-        
+        taxi_number TEXT UNIQUE NOT NULL, -- Unique taxi number
+
+        FOREIGN KEY (trip_id) 
+            REFERENCES tblBookings(trip_id) -- Foreign key constraint referencing the trips table
 
         FOREIGN KEY (users_id) 
             REFERENCES tblBookings(users_id) -- Foreign key constraint referencing the pasengers table
