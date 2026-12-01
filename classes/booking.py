@@ -10,4 +10,3 @@ def __init__(self, booking_id: int, title: str, number: int):
         self.booking_id = booking_id 
         self.title = title 
         self.number = number 
-www
