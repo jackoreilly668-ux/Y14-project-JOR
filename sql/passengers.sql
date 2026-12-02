@@ -13,7 +13,7 @@ cursor.execute("""
         dropoff_address TEXT NOT NULL -- Address of the dropoff location (required)
     
         FOREIGN KEY (user_id) 
-            REFERENCES tblBookings(user_id) -- Foreign key constraint referencing the user table
+            REFERENCES tbluser(user_id) -- Foreign key constraint referencing the user table
 
         )
 
